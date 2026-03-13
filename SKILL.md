@@ -324,8 +324,20 @@ When user says "export", deliver all of these:
 | WAV | `suno_get_wav` | Lossless audio |
 | 12-track stems | curl `all_stems` | Full instrument separation |
 | MIDI | curl `/suno/midi` per stem | Note data for DAW editing |
+| Lyrics | Save as .txt | Pure lyrics without metatags |
+| **Full Prompt** | Save as .md | **Style prompt + lyrics with metatags + parameters + section timeline + generation path** |
+| Clips | ffmpeg cut | Key segments: Pre-Chorus+Chorus, 15s Hook, Bridge+Outro, etc. |
 
 No MP4 by default (only on explicit request).
+
+### Full Prompt Archive (Must-Do Final Step)
+
+Every completed song MUST save a `完整Prompt.md` containing:
+1. **Style Prompt** - exact text used
+2. **Lyrics Prompt** - with all metatags intact
+3. **Parameters** - model, vocal_gender, title, audio_id
+4. **Section Timeline** - start/end times from `get_timing`
+5. **Generation Path** - step-by-step how the final version was built (generate -> replace -> extend -> concat)
 
 ---
 
