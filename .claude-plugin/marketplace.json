@@ -1,0 +1,15 @@
+{
+  "name": "suno-music-skill",
+  "owner": {
+    "name": "RooikeCAO",
+    "url": "https://github.com/RooikeCAO"
+  },
+  "plugins": [
+    {
+      "name": "suno-music-production",
+      "source": "./",
+      "description": "Suno AI music production skill for Claude Code. Covers the full workflow: lyrics writing, style prompt engineering, segmented generation, extend, concat, replace, stems separation, and export.",
+      "version": "1.0.0"
+    }
+  ]
+}
